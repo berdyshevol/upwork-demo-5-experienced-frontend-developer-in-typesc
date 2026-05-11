@@ -2,7 +2,7 @@
 
 ## Live demo
 
-https://upwork-demo-5-experienced-frontend-developer-in-type-da527jclx.vercel.app
+https://upwork-demo-5-experienced-frontend.vercel.app
 
 
 A fast, typed Next.js (App Router) dashboard for searching public GitHub repositories.

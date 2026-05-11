@@ -1,5 +1,10 @@
 # GitHub Repo Explorer
 
+## Live demo
+
+https://upwork-demo-5-experienced-frontend-developer-in-type-da527jclx.vercel.app
+
+
 A fast, typed Next.js (App Router) dashboard for searching public GitHub repositories.
 Built as a deployable demo of an experienced TypeScript / React frontend.
 
